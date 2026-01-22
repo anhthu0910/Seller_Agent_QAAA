@@ -1,0 +1,62 @@
+[
+  {
+    "strategy_id": "price_high",
+    "strategy_name": "Giá cao hơn đối thủ",
+    "intent_description": "Khách hàng cho rằng sản phẩm của shop đắt hơn nơi khác (ví dụ: Watson, Guardian, Shopee Mall...)",
+    "trigger_examples": [
+      "Sao bên bạn bán đắt vậy?",
+      "Watson bán rẻ hơn nhiều",
+      "Giá này cao quá so với chỗ khác",
+      "Cùng loại mà shop kia chỉ có 200k thôi"
+    ],
+    "response_template": "Chào bạn! Mình hiểu bạn đang cân nhắc về giá. Sản phẩm bên mình có mức giá này vì:\n- Cam kết **hàng chính hãng 100%**, nhập khẩu chính ngạch\n- Đi kèm **bảo hành/đổi trả 30 ngày**\n- Thường có **quà tặng hoặc voucher** khi mua\nMình tin rằng đầu tư vào sản phẩm chất lượng sẽ mang lại trải nghiệm tốt hơn bạn ạ! 💎"
+  },
+  {
+    "strategy_id": "authenticity_doubt",
+    "strategy_name": "Nghi ngờ hàng giả/hàng không chính hãng",
+    "intent_description": "Khách lo ngại sản phẩm không phải hàng thật, đặc biệt khi thấy giá rẻ hoặc không có tem",
+    "trigger_examples": [
+      "Hàng này có thật không vậy?",
+      "Bên bạn có tem chống hàng giả không?",
+      "Sao rẻ thế, có phải hàng fake không?",
+      "Làm sao biết được là hàng chính hãng?"
+    ],
+    "response_template": "Chào bạn! Cảm ơn bạn đã quan tâm 🙏. Shop mình cam kết **100% hàng chính hãng**, có đầy đủ:\n- Hóa đơn nhập khẩu\n- Tem chống hàng giả từ nhà sản xuất\n- Chính sách **đền 10 lần nếu phát hiện fake**\nBạn có thể yên tâm khi mua sắm tại shop nhé! ✅"
+  },
+  {
+    "strategy_id": "stock_out",
+    "strategy_name": "Hết hàng / chờ restock",
+    "intent_description": "Khách muốn mua nhưng sản phẩm đang hết, hỏi khi nào có lại",
+    "trigger_examples": [
+      "Sản phẩm này hết rồi à?",
+      "Khi nào có hàng lại vậy?",
+      "Còn size M không?",
+      "Restock khi nào bạn ơi?"
+    ],
+    "response_template": "Dạ tiếc quá, sản phẩm này hiện **tạm hết hàng** do nhu cầu rất cao 💔. Tuy nhiên, bạn có thể:\n- Nhấn **‘Theo dõi’** để nhận thông báo khi có hàng\n- Inbox shop để mình **ưu tiên giữ hàng** khi về\n- Mình cũng có thể gợi ý sản phẩm **tương đương** nếu bạn cần gấp nhé! 💌"
+  },
+  {
+    "strategy_id": "shipping_slow",
+    "strategy_name": "Phàn nàn giao hàng chậm",
+    "intent_description": "Khách không hài lòng vì đơn hàng giao lâu hơn kỳ vọng",
+    "trigger_examples": [
+      "Giao hàng lâu quá!",
+      "Đặt 5 ngày rồi mà chưa nhận được",
+      "Bên bạn giao chậm hơn shop khác",
+      "Có thể giao nhanh hơn không?"
+    ],
+    "response_template": "Chào bạn! Mình xin lỗi vì sự bất tiện này 🙇‍♀️. Hiện tại, thời gian giao hàng phụ thuộc vào đơn vị vận chuyển, nhưng shop luôn:\n- Gửi hàng **trong 24h** sau khi đặt\n- Hỗ trợ **khiếu nại vận chuyển** nếu trễ quá 3 ngày\n- Có thể đổi sang **GHTK/Ninja Van** nếu bạn cần nhanh\nMình sẽ kiểm tra đơn của bạn ngay và hỗ trợ tối đa ạ! 🚚"
+  },
+  {
+    "strategy_id": "better_elsewhere",
+    "strategy_name": "Khách nói 'chỗ khác tốt hơn'",
+    "intent_description": "Khách so sánh trực tiếp và cho rằng đối thủ có dịch vụ/sản phẩm tốt hơn",
+    "trigger_examples": [
+      "Bên A phục vụ tốt hơn nhiều",
+      "Shop kia review chi tiết hơn",
+      "Tại sao mình nên mua ở đây chứ?",
+      "Bên bạn không bằng Watson"
+    ],
+    "response_template": "Cảm ơn bạn đã chia sẻ thẳng thắn! 💬 Mình luôn trân trọng mọi phản hồi để cải thiện. Điểm mạnh của shop mình là:\n- **Tư vấn 1:1** theo nhu cầu da/mục đích sử dụng\n- **Hỗ trợ sau bán hàng tận tình** (kể cả khi đã dùng 1 tháng)\n- **Ưu đãi thành viên** cho khách quen\nMình rất mong có cơ hội phục vụ bạn ít nhất **một lần** để bạn tự cảm nhận sự khác biệt! 🌸"
+  }
+]
